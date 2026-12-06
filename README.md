@@ -79,6 +79,9 @@ As a Software Engineering and Systems Analysis and Development (ADS) student, I 
   <a href="https://www.instagram.com/thais_.gfo?vrfl=ampsY3VmdXp4aHJh">
     <img src="https://img.shields.io/badge/Instagram-FF4D8D?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
+  <a href="https://www.linkedin.com/in/tha%C3%ADs-geovanna">
+    <img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=FF4D8D" alt="LinkedIn" />
+  </a>
   <a href="https://github.com/ThaisGeovanna">
     <img src="https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=FF4D8D" alt="GitHub" />
   </a>
